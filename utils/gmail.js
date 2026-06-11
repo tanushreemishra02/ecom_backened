@@ -9,7 +9,7 @@ const dotenv=require('dotenv').config();
     auth:{
         user:process.env.GMAILUSER,
         pass:process.env.GMAILPASS
-    }
+     }
    })
   const message = {
   from: process.env.GMAILUSER,
