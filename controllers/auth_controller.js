@@ -47,7 +47,7 @@ exports.login=async (req,res)=>{
     //verify token 
     let token=req.headers.authorization.split(' ')[1]
      let isverified=await jwt.verify(token,process.env.SECRETKEY)
-     if(!isvalid) return res.json({"msg":"token is invalid"})
+     if(!isverified) return res.json({"msg":"token is invalid"})
       
      res.json({"msg":"loggin successfully!!"})
     }
